@@ -1,0 +1,56 @@
+:root{
+    
+--White: hsl(0, 0%, 100%);
+
+--Slate-300: hsl(212, 45%, 89%);
+--Slate-500: hsl(216, 15%, 48%);
+--Slate-900: hsl(218, 44%, 22%);
+
+--Font-size: 15px
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: var(--Slate-300);
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400,700;
+  font-style: normal;
+}
+main{
+    width: 320px;
+    height: 495px;
+    background-color: var(--White);
+    margin: 100px auto;
+        border-radius: 15px;
+
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.content img{
+    width: 91%;
+    height: 280px;
+    margin: 20px;
+    border-radius: 12px;
+
+}
+.content h1{
+    font-size: 20px;
+    width: 80%;
+    margin: 20px;
+    font-weight: 700;
+    color: var(--Slate-900);
+}
+.content p{
+    width: 80%;
+    font-size: var(--Font-size);
+    color: var(--Slate-500);
+}
